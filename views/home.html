@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/Airplane_silhouette.svg" type="image/x-icon">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/formValidation.js" defer></script>
+    <title>Vacation Form</title>
+</head>
+<body>
+    <main>
+        <div id="banner-heading">
+            <h1>Book Your Dream Vacation</h1>
+        </div>
+        <form action="/submit-data" method="post" id="form">
+            <label for="destination">Destination</label>
+            <span class="error" id="err-dest">Must select a destination!</span>
+            <select name="destination" id="destination">
+                <option value="none">Choose a destination...</option>
+                <option value="bali">Bali, Indonesia</option>
+                <option value="paris">Paris, France</option>
+                <option value="tokyo">Tokyo, Japan</option>
+                <option value="maldives">Maldives</option>
+                <option value="newyorkcity">New York City, USA</option>
+            </select>
+
+            <div id="two-column">
+                <div class="label-input">
+                    <label for="departure">Departure Date</label>
+                    <span class="error"></span>
+                    <input type="date" name="departure-date" id="departure">
+                </div>
+                <div class="label-input">
+                    <label for="travelers">Number of Travelers</label>
+                    <span class="error" id="err-travel">Please enter a number greater than zero!</span>
+                    <input type="number" name="number-of-travelers" id="travelers">
+                </div>
+            </div>
+
+            <button type="submit">Find My Vacation</button>
+        </form>
+    </main>
+    <footer>GitHub Repository: <a href="https://github.com/allenres/vacation-booking-form">https://github.com/allenres/vacation-booking-form</a></footer>
+</body>
+</html>
